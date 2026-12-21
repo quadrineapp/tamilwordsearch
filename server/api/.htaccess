@@ -1,0 +1,5 @@
+# Only open.php and stats.php are meant to be reached from the web.
+<FilesMatch "^(config|config\.sample|db)\.php$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
