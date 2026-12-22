@@ -10,3 +10,9 @@
 
 The table is created on the first request. `open.php` is public, so treat the
 counts as a guide: anyone who studies the app could send made-up opens.
+
+# Download page
+
+Upload `index.html`, `privacy.html` and the `media` folder to
+`tamilnaduquiz.com/tamilwordsearch/`. The Google Play button is live; the Apple one reads "Coming soon"
+until you add its link in `index.html`.
